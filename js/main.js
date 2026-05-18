@@ -349,6 +349,8 @@ document.addEventListener('DOMContentLoaded', () => {
         button.addEventListener('click', () => applyGalleryFilter(button.dataset.galleryFilter));
     });
 
+    renderArchiveGallery();
     applyGalleryFilter('gaze');
+
 
 });
