@@ -88,11 +88,13 @@
                     Whether she is photographing a family, an artist, a maker, or an editorial story, the feeling is the same: grounded, luminous, and deeply personal. Moss &amp; Tea is for people who want photographs with soul, not polish alone.
                 </p>
             </div>
-            <div class="portfolio__chapters" id="portfolioChapters" role="tablist" aria-label="Portfolio chapters">
-                <button class="portfolio__chapter portfolio__chapter--active" type="button" data-gallery-filter="gaze" role="tab" aria-selected="true">The Gaze</button>
-                <button class="portfolio__chapter" type="button" data-gallery-filter="duet" role="tab" aria-selected="false">The Accord</button>
-                <button class="portfolio__chapter" type="button" data-gallery-filter="threshold" role="tab" aria-selected="false">The Threshold</button>
-            </div>
+            <nav class="portfolio__nav" id="portfolioChapters" role="tablist" aria-label="Portfolio chapters">
+                <button class="portfolio__tab portfolio__tab--active" type="button" data-gallery-filter="gaze" role="tab" aria-selected="true">The Gaze</button>
+                <span class="portfolio__divider" aria-hidden="true"></span>
+                <button class="portfolio__tab" type="button" data-gallery-filter="duet" role="tab" aria-selected="false">The Accord</button>
+                <span class="portfolio__divider" aria-hidden="true"></span>
+                <button class="portfolio__tab" type="button" data-gallery-filter="threshold" role="tab" aria-selected="false">The Threshold</button>
+            </nav>
             <div class="portfolio__chapter-copy" id="portfolioChapterCopy" aria-live="polite"></div>
         </div>
         <div class="gallery" id="gallery" aria-live="polite"></div>
