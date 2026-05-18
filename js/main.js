@@ -5,81 +5,141 @@
 
 const galleryChapters = {
     gaze: {
-        text: 'The Gaze gathers intimate portraits where women hold their interior life with quiet power. Light, shadow, and direct presence create images that feel like private conversations.'
+        text: 'The Gaze gathers intimate portraits of women — direct, tender, and fully present. These images hold the interior life without performance: light on skin, quiet refusal, adornment, and the soft power of being seen.'
     },
-    earth: {
-        text: 'The Living World moves between body and landscape: skin in water, feet on sand, light on desert ridges, the small creatures and vast textures Irina treats with the same tenderness as a face.'
+    connection: {
+        text: 'Bonds & Belonging follows connection: couples, engagements, and the quiet choreography between people. Irina photographs relationships as living spaces — hands, glances, and the space between two bodies.'
     },
-    ritual: {
-        text: 'Ritual & Remembrance holds the ceremonial and the trace: editorial transformations, mythological masks, the afterimages of presence — beds, fruit, light through a door, the quiet relics that remain when the moment has passed.'
+    trace: {
+        text: 'Earth, Light & Trace widens to place and memory: Tulum light, desert ridges, film studies, still lifes, and the small relics left when presence moves on. These are the textures and traces that ground the work.'
     }
 };
 
 const galleryImages = [
-    { file: 'Abby06BW.jpg', category: 'gaze', caption: 'Woman as Sacred — Mask, fruit, and gaze', alt: 'Black and white portrait with face paint beneath fruit branches', layout: 'tall' },
-    { file: 'Abby08.jpg', category: 'gaze', caption: 'Woman as Sacred — Figure among oranges', alt: 'Portrait of a woman standing among orange trees', layout: 'wide' },
-    { file: 'Braina05.jpg', category: 'gaze', caption: 'Woman as Sacred — Seated in the forest', alt: 'Black and white portrait of a woman seated among fallen leaves', layout: '' },
-    { file: 'Braina11BW.jpg', category: 'gaze', caption: 'Woman as Sacred — Crowned in shadow', alt: 'Black and white close portrait of a woman with a floral crown', layout: 'tall' },
-    { file: 'G3A5407B.jpg', category: 'gaze', caption: 'Woman as Sacred — Leaf over the eyes', alt: 'Black and white close portrait with a leaf held over the face', layout: 'wide' },
-    { file: 'Ganna08.jpg', category: 'gaze', caption: 'Woman as Sacred — Veil and hand', alt: 'Black and white portrait partly hidden by draped fabric', layout: 'tall' },
-    { file: 'MG_1382.jpg', category: 'gaze', caption: 'Woman as Sacred — Embrace', alt: 'Black and white close portrait of two women embracing', layout: '' },
-    { file: 'Makenna09S.jpg', category: 'gaze', caption: 'Woman as Sacred — Matchlight', alt: 'Low-key portrait of a woman holding a match', layout: 'tall' },
-    { file: 'berit21B.jpg', category: 'gaze', caption: 'Woman as Sacred — Skin, grain, breath', alt: 'Black and white close portrait focused on cheek, lips, and freckles', layout: '' },
-    { file: 'cenit_12B.jpg', category: 'gaze', caption: 'Woman as Sacred — CENIT, eyes closed', alt: 'Black and white portrait of CENIT with eyes closed and a necklace', layout: 'tall' },
-    { file: 'cenit_21B.jpg', category: 'gaze', caption: 'Woman as Sacred — CENIT, guarded light', alt: 'Black and white portrait of CENIT with hands covering her eyes', layout: '' },
-    { file: 'cenit_28.jpg', category: 'gaze', caption: 'Woman as Sacred — CENIT, hand and necklace', alt: 'Black and white portrait crop of CENIT leaning forward', layout: 'tall' },
-    { file: 'noemie8bw.jpg', category: 'gaze', caption: 'Woman as Sacred — Face in leaves', alt: 'Black and white portrait of a woman framed by leaves', layout: '' },
-
-    { file: 'BB16.jpg', category: 'earth', caption: 'Body Landscapes — Rest on concrete', alt: 'Black and white image of a figure lying on the ground', layout: 'wide' },
-    { file: 'Braina10.jpg', category: 'earth', caption: 'Body Landscapes — Back turned to the river', alt: 'Black and white portrait from behind near a river', layout: 'tall' },
-    { file: 'Braina14.jpg', category: 'earth', caption: 'Body Landscapes — Green at the waterline', alt: 'Woman in a green dress sitting near blue water', layout: '' },
-    { file: 'Braina20.jpg', category: 'earth', caption: 'Body Landscapes — Bones and hand', alt: 'Black and white portrait with hand covering face and skeleton print shirt', layout: 'wide' },
-    { file: 'G3A1886.jpg', category: 'earth', caption: 'Body Landscapes — Arched on sand', alt: 'Black and white figure arching backward on sand', layout: 'tall' },
-    { file: 'G3A1901.jpg', category: 'earth', caption: 'Body Landscapes — Kneeling in sand', alt: 'Black and white figure kneeling on sand', layout: '' },
-    { file: 'G3A5320.jpg', category: 'earth', caption: 'Body Landscapes — Under falling water', alt: 'Figure seated beneath a waterfall', layout: 'wide' },
-    { file: 'cenit_river01.jpg', category: 'earth', caption: 'Body Landscapes — CENIT by the river', alt: 'Portrait of CENIT sitting beside a river', layout: 'tall' },
-
-    { file: 'harvest/annenberg-beauty-culture/annenberg_01.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, veil study I', alt: 'Archived Annenberg Beauty CULTure image by Irina Garaiacu with a face obscured by pale veil', layout: 'tall' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_02.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, profile in light', alt: 'Archived Annenberg Beauty CULTure profile portrait by Irina Garaiacu', layout: 'tall' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_03.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, veiled profile', alt: 'Archived Annenberg Beauty CULTure veiled portrait by Irina Garaiacu', layout: 'tall' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_04.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, low light gaze', alt: 'Archived Annenberg Beauty CULTure portrait by Irina Garaiacu in low light', layout: 'tall' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_05.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, blurred double', alt: 'Archived Annenberg Beauty CULTure blurred black and white portrait by Irina Garaiacu', layout: '' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_06.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, painted face', alt: 'Archived Annenberg Beauty CULTure painted face by Irina Garaiacu', layout: '' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_07.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, doll figure', alt: 'Archived Annenberg Beauty CULTure doll-like face by Irina Garaiacu', layout: 'tall' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_08.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, fracture mask', alt: 'Archived Annenberg Beauty CULTure mask portrait by Irina Garaiacu', layout: 'tall' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_09.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, fan portrait I', alt: 'Archived Annenberg Beauty CULTure fan portrait by Irina Garaiacu', layout: 'tall' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_10.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, painted blur', alt: 'Archived Annenberg Beauty CULTure painterly portrait by Irina Garaiacu', layout: 'wide' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_11.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, fan portrait II', alt: 'Archived Annenberg Beauty CULTure fan portrait by Irina Garaiacu', layout: 'tall' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_12.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, reclining figure', alt: 'Archived Annenberg Beauty CULTure reclining figure by Irina Garaiacu', layout: 'wide' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_13.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, maker and puppet', alt: 'Archived Annenberg Beauty CULTure puppet image by Irina Garaiacu', layout: 'wide' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_14.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, paper body', alt: 'Archived Annenberg Beauty CULTure paper costume image by Irina Garaiacu', layout: 'wide' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_15.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, stitched face', alt: 'Archived Annenberg Beauty CULTure stitched-face character by Irina Garaiacu', layout: 'tall' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_16.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, masked wreath', alt: 'Archived Annenberg Beauty CULTure masked figure in a wreath by Irina Garaiacu', layout: 'tall' },
-    { file: 'harvest/annenberg-beauty-culture/annenberg_17.jpg', category: 'ritual', caption: 'Mythology — Beauty CULTure, skin of light', alt: 'Archived Annenberg Beauty CULTure close abstract texture by Irina Garaiacu', layout: 'wide' },
-
-    { file: 'harvest/no-substance-alexis/alexis_01.jpg', category: 'ritual', caption: 'Editorial as Ritual — Alexis, garment at dusk I', alt: 'No Substance editorial photograph by Irina Garaiacu of Alexis holding a garment at dusk', layout: 'tall' },
-    { file: 'harvest/no-substance-alexis/alexis_02.jpg', category: 'ritual', caption: 'Editorial as Ritual — Alexis, field at sunset', alt: 'No Substance editorial photograph by Irina Garaiacu of Alexis standing in a field at sunset', layout: 'tall' },
-    { file: 'harvest/no-substance-alexis/alexis_03.jpg', category: 'ritual', caption: 'Editorial as Ritual — Alexis, pressed leaf', alt: 'No Substance editorial still life photograph by Irina Garaiacu of a leaf on dark fabric', layout: '' },
-    { file: 'harvest/no-substance-alexis/alexis_04.jpg', category: 'ritual', caption: 'Editorial as Ritual — Festival dress apparition', alt: 'No Substance editorial photograph by Irina Garaiacu of a pale dress hanging outdoors', layout: 'tall' },
-    { file: 'harvest/no-substance-alexis/alexis_05.jpg', category: 'ritual', caption: 'Editorial as Ritual — Ground as textile', alt: 'No Substance editorial ground texture photograph by Irina Garaiacu', layout: '' },
-    { file: 'harvest/no-substance-alexis/alexis_06.jpg', category: 'ritual', caption: 'Editorial as Ritual — Alexis, walking through dusk', alt: 'No Substance editorial photograph by Irina Garaiacu of Alexis walking outdoors', layout: 'tall' },
-    { file: 'harvest/no-substance-alexis/alexis_07.jpg', category: 'ritual', caption: 'Editorial as Ritual — Alexis, garment at dusk II', alt: 'No Substance editorial close photograph by Irina Garaiacu of Alexis with garment and sunset light', layout: 'tall' },
-
-    { file: 'G3A5499.jpg', category: 'earth', caption: 'Faces of Nature — Rain surface', alt: 'Close study of rain and water spray', layout: 'wide' },
-    { file: 'IMG_5969.jpg', category: 'earth', caption: 'Faces of Nature — Jellyfish, luminous dark', alt: 'Jellyfish glowing against a dark background', layout: 'tall' },
-    { file: 'IMG_5982.jpg', category: 'earth', caption: 'Faces of Nature — Jellyfish, orange trace', alt: 'Orange jellyfish in dark water', layout: '' },
-    { file: 'MG_8849.jpg', category: 'earth', caption: 'Faces of Nature — Desert from above', alt: 'Aerial view of desert ridges', layout: 'wide' },
-    { file: 'bug05.jpg', category: 'earth', caption: 'Faces of Nature — Wing and blue', alt: 'Macro photograph of an insect wing', layout: 'tall' },
-    { file: 'bug06B.jpg', category: 'earth', caption: 'Faces of Nature — Beetle in black', alt: 'Black and white macro photograph of a beetle', layout: '' },
-    { file: 'nhmla02.jpg', category: 'ritual', caption: 'Afterimages — Museum ground', alt: 'Antlers and animal legs in a museum-like natural scene', layout: 'wide' },
-    { file: 'nhmla03.jpg', category: 'ritual', caption: 'Afterimages — Forest floor', alt: 'Dark forest floor with moss and small flowers', layout: '' },
-    { file: 'nhmla04.jpg', category: 'ritual', caption: 'Afterimages — Fossil trace', alt: 'Dark study of a fossil or bone-like form on the ground', layout: '' },
-
-    { file: 'IMG_6420.jpg', category: 'ritual', caption: 'Afterimages — Car at water edge', alt: 'A car parked near water in muted light', layout: 'wide' },
-    { file: 'Makenna13.jpg', category: 'ritual', caption: 'Afterimages — Fruit and cloth', alt: 'Still life of fruit and stains on white cloth', layout: '' },
-    { file: 'Margo10.jpg', category: 'ritual', caption: 'Afterimages — Blue threshold', alt: 'Woman seen from behind in a blue corridor', layout: 'tall' },
-    { file: 'bed.jpg', category: 'ritual', caption: 'Afterimages — Unmade bed', alt: 'Dark interior photograph of an unmade bed', layout: 'wide' },
-    { file: 'random.jpg', category: 'ritual', caption: 'Afterimages — Slant of light', alt: 'Interior wall with a narrow slant of window light', layout: '' }
+    { file: '4869.jpg', category: 'gaze', caption: 'The Gaze — 4869', alt: 'Photograph by Irina Crawford: 4869.jpg', layout: '' },
+    { file: '4870.jpg', category: 'gaze', caption: 'The Gaze — 4870', alt: 'Photograph by Irina Crawford: 4870.jpg', layout: '' },
+    { file: 'Abby07.jpg', category: 'gaze', caption: 'The Gaze — Abby07', alt: 'Photograph by Irina Crawford: Abby07.jpg', layout: '' },
+    { file: 'Abigail20130306_15S.jpg', category: 'gaze', caption: 'The Gaze — Abigail20130306 15S', alt: 'Photograph by Irina Crawford: Abigail20130306_15S.jpg', layout: '' },
+    { file: 'Alex04.jpg', category: 'gaze', caption: 'The Gaze — Alex04', alt: 'Photograph by Irina Crawford: Alex04.jpg', layout: '' },
+    { file: 'Alex07.jpg', category: 'gaze', caption: 'The Gaze — Alex07', alt: 'Photograph by Irina Crawford: Alex07.jpg', layout: '' },
+    { file: 'Alex09.jpg', category: 'gaze', caption: 'The Gaze — Alex09', alt: 'Photograph by Irina Crawford: Alex09.jpg', layout: '' },
+    { file: 'Alex15.jpg', category: 'gaze', caption: 'The Gaze — Alex15', alt: 'Photograph by Irina Crawford: Alex15.jpg', layout: '' },
+    { file: 'Alexis049.jpg', category: 'gaze', caption: 'The Gaze — Alexis049', alt: 'Photograph by Irina Crawford: Alexis049.jpg', layout: '' },
+    { file: 'Aned_28.jpg', category: 'gaze', caption: 'The Gaze — Aned 28', alt: 'Photograph by Irina Crawford: Aned_28.jpg', layout: '' },
+    { file: 'Aned_29BW.jpg', category: 'gaze', caption: 'The Gaze — Aned 29Bw', alt: 'Photograph by Irina Crawford: Aned_29BW.jpg', layout: '' },
+    { file: 'Aned_37.jpg', category: 'gaze', caption: 'The Gaze — Aned 37', alt: 'Photograph by Irina Crawford: Aned_37.jpg', layout: '' },
+    { file: 'Archive22.jpg', category: 'threshold', caption: 'The Threshold — Archive22', alt: 'Photograph by Irina Crawford: Archive22.jpg', layout: '' },
+    { file: 'Archive24.jpg', category: 'threshold', caption: 'The Threshold — Archive24', alt: 'Photograph by Irina Crawford: Archive24.jpg', layout: '' },
+    { file: 'Archive27.jpg', category: 'threshold', caption: 'The Threshold — Archive27', alt: 'Photograph by Irina Crawford: Archive27.jpg', layout: '' },
+    { file: 'BB09.jpg', category: 'gaze', caption: 'The Gaze — Bb09', alt: 'Photograph by Irina Crawford: BB09.jpg', layout: '' },
+    { file: 'BB12.jpg', category: 'gaze', caption: 'The Gaze — Bb12', alt: 'Photograph by Irina Crawford: BB12.jpg', layout: '' },
+    { file: 'Braina05.jpg', category: 'gaze', caption: 'The Gaze — Braina05', alt: 'Photograph by Irina Crawford: Braina05.jpg', layout: '' },
+    { file: 'Braina11BW.jpg', category: 'gaze', caption: 'The Gaze — Braina11Bw', alt: 'Photograph by Irina Crawford: Braina11BW.jpg', layout: '' },
+    { file: 'Braina14.jpg', category: 'gaze', caption: 'The Gaze — Braina14', alt: 'Photograph by Irina Crawford: Braina14.jpg', layout: '' },
+    { file: 'Braina16.jpg', category: 'gaze', caption: 'The Gaze — Braina16', alt: 'Photograph by Irina Crawford: Braina16.jpg', layout: '' },
+    { file: 'Braina19.jpg', category: 'gaze', caption: 'The Gaze — Braina19', alt: 'Photograph by Irina Crawford: Braina19.jpg', layout: '' },
+    { file: 'Braina20.jpg', category: 'gaze', caption: 'The Gaze — Braina20', alt: 'Photograph by Irina Crawford: Braina20.jpg', layout: '' },
+    { file: 'Circle08.jpg', category: 'threshold', caption: 'The Threshold — Circle08', alt: 'Photograph by Irina Crawford: Circle08.jpg', layout: '' },
+    { file: 'Circle11.jpg', category: 'threshold', caption: 'The Threshold — Circle11', alt: 'Photograph by Irina Crawford: Circle11.jpg', layout: '' },
+    { file: 'DJ_Couple029.jpg', category: 'duet', caption: 'The Duet — Dj Couple029', alt: 'Photograph by Irina Crawford: DJ_Couple029.jpg', layout: '' },
+    { file: 'DJ_Couple038.jpg', category: 'duet', caption: 'The Duet — Dj Couple038', alt: 'Photograph by Irina Crawford: DJ_Couple038.jpg', layout: '' },
+    { file: 'DJ_Couple069.jpg', category: 'duet', caption: 'The Duet — Dj Couple069', alt: 'Photograph by Irina Crawford: DJ_Couple069.jpg', layout: '' },
+    { file: 'DJ_Couple089.jpg', category: 'duet', caption: 'The Duet — Dj Couple089', alt: 'Photograph by Irina Crawford: DJ_Couple089.jpg', layout: '' },
+    { file: 'DJ_Couple100.jpg', category: 'duet', caption: 'The Duet — Dj Couple100', alt: 'Photograph by Irina Crawford: DJ_Couple100.jpg', layout: '' },
+    { file: 'DJ_Couple113.jpg', category: 'duet', caption: 'The Duet — Dj Couple113', alt: 'Photograph by Irina Crawford: DJ_Couple113.jpg', layout: '' },
+    { file: 'Damian&Ahra_Engagement01.jpg', category: 'duet', caption: 'The Duet — Damian&Ahra Engagement01', alt: 'Photograph by Irina Crawford: Damian&Ahra_Engagement01.jpg', layout: '' },
+    { file: 'Damian&Ahra_Engagement02.jpg', category: 'duet', caption: 'The Duet — Damian&Ahra Engagement02', alt: 'Photograph by Irina Crawford: Damian&Ahra_Engagement02.jpg', layout: '' },
+    { file: 'E30.jpg', category: 'threshold', caption: 'The Threshold — E30', alt: 'Photograph by Irina Crawford: E30.jpg', layout: '' },
+    { file: 'Haley19.jpg', category: 'gaze', caption: 'The Gaze — Haley19', alt: 'Photograph by Irina Crawford: Haley19.jpg', layout: '' },
+    { file: 'IMG_0277.JPG', category: 'threshold', caption: 'The Threshold — Img 0277', alt: 'Photograph by Irina Crawford: IMG_0277.JPG', layout: '' },
+    { file: 'IMG_0290.JPG', category: 'threshold', caption: 'The Threshold — Img 0290', alt: 'Photograph by Irina Crawford: IMG_0290.JPG', layout: '' },
+    { file: 'IMG_0349.jpg', category: 'threshold', caption: 'The Threshold — Img 0349', alt: 'Photograph by Irina Crawford: IMG_0349.jpg', layout: '' },
+    { file: 'IMG_5820.JPG', category: 'threshold', caption: 'The Threshold — Img 5820', alt: 'Photograph by Irina Crawford: IMG_5820.JPG', layout: '' },
+    { file: 'IMG_7029.JPG', category: 'threshold', caption: 'The Threshold — Img 7029', alt: 'Photograph by Irina Crawford: IMG_7029.JPG', layout: '' },
+    { file: 'IMG_7030.JPG', category: 'threshold', caption: 'The Threshold — Img 7030', alt: 'Photograph by Irina Crawford: IMG_7030.JPG', layout: '' },
+    { file: 'IMG_7037.JPG', category: 'threshold', caption: 'The Threshold — Img 7037', alt: 'Photograph by Irina Crawford: IMG_7037.JPG', layout: '' },
+    { file: 'IMG_8273.JPG', category: 'threshold', caption: 'The Threshold — Img 8273', alt: 'Photograph by Irina Crawford: IMG_8273.JPG', layout: '' },
+    { file: 'IMG_8608.JPG', category: 'threshold', caption: 'The Threshold — Img 8608', alt: 'Photograph by Irina Crawford: IMG_8608.JPG', layout: '' },
+    { file: 'IMG_8996.jpg', category: 'threshold', caption: 'The Threshold — Img 8996', alt: 'Photograph by Irina Crawford: IMG_8996.jpg', layout: '' },
+    { file: 'IMG_9082.JPG', category: 'threshold', caption: 'The Threshold — Img 9082', alt: 'Photograph by Irina Crawford: IMG_9082.JPG', layout: '' },
+    { file: 'Kristina_18.jpg', category: 'gaze', caption: 'The Gaze — Kristina 18', alt: 'Photograph by Irina Crawford: Kristina_18.jpg', layout: '' },
+    { file: 'Makenna03.jpg', category: 'gaze', caption: 'The Gaze — Makenna03', alt: 'Photograph by Irina Crawford: Makenna03.jpg', layout: '' },
+    { file: 'Makenna04.jpg', category: 'gaze', caption: 'The Gaze — Makenna04', alt: 'Photograph by Irina Crawford: Makenna04.jpg', layout: '' },
+    { file: 'Makenna06.jpg', category: 'gaze', caption: 'The Gaze — Makenna06', alt: 'Photograph by Irina Crawford: Makenna06.jpg', layout: '' },
+    { file: 'Makenna08.jpg', category: 'gaze', caption: 'The Gaze — Makenna08', alt: 'Photograph by Irina Crawford: Makenna08.jpg', layout: '' },
+    { file: 'Makenna09.jpg', category: 'gaze', caption: 'The Gaze — Makenna09', alt: 'Photograph by Irina Crawford: Makenna09.jpg', layout: '' },
+    { file: 'Makenna13.jpg', category: 'gaze', caption: 'The Gaze — Makenna13', alt: 'Photograph by Irina Crawford: Makenna13.jpg', layout: '' },
+    { file: 'P1.jpg', category: 'threshold', caption: 'The Threshold — P1', alt: 'Photograph by Irina Crawford: P1.jpg', layout: '' },
+    { file: 'Paul&Lauren30.jpg', category: 'duet', caption: 'The Duet — Paul&Lauren30', alt: 'Photograph by Irina Crawford: Paul&Lauren30.jpg', layout: '' },
+    { file: 'R_G3A2047.jpg', category: 'threshold', caption: 'The Threshold — R G3A2047', alt: 'Photograph by Irina Crawford: R_G3A2047.jpg', layout: '' },
+    { file: 'R_G3A2245.jpg', category: 'threshold', caption: 'The Threshold — R G3A2245', alt: 'Photograph by Irina Crawford: R_G3A2245.jpg', layout: '' },
+    { file: 'R_G3A2251.jpg', category: 'threshold', caption: 'The Threshold — R G3A2251', alt: 'Photograph by Irina Crawford: R_G3A2251.jpg', layout: '' },
+    { file: 'R_G3A2461.jpg', category: 'threshold', caption: 'The Threshold — R G3A2461', alt: 'Photograph by Irina Crawford: R_G3A2461.jpg', layout: '' },
+    { file: 'R_G3A2819.jpg', category: 'threshold', caption: 'The Threshold — R G3A2819', alt: 'Photograph by Irina Crawford: R_G3A2819.jpg', layout: '' },
+    { file: 'RenZo16.jpg', category: 'gaze', caption: 'The Gaze — Renzo16', alt: 'Photograph by Irina Crawford: RenZo16.jpg', layout: '' },
+    { file: 'RenZo21.jpg', category: 'gaze', caption: 'The Gaze — Renzo21', alt: 'Photograph by Irina Crawford: RenZo21.jpg', layout: '' },
+    { file: 'RenZo38.jpg', category: 'gaze', caption: 'The Gaze — Renzo38', alt: 'Photograph by Irina Crawford: RenZo38.jpg', layout: '' },
+    { file: 'Sample06.JPG', category: 'threshold', caption: 'The Threshold — Sample06', alt: 'Photograph by Irina Crawford: Sample06.JPG', layout: '' },
+    { file: 'Sample13.JPG', category: 'threshold', caption: 'The Threshold — Sample13', alt: 'Photograph by Irina Crawford: Sample13.JPG', layout: '' },
+    { file: 'Sample17.JPG', category: 'threshold', caption: 'The Threshold — Sample17', alt: 'Photograph by Irina Crawford: Sample17.JPG', layout: '' },
+    { file: 'Sample18.JPG', category: 'threshold', caption: 'The Threshold — Sample18', alt: 'Photograph by Irina Crawford: Sample18.JPG', layout: '' },
+    { file: 'Sample31.jpg', category: 'threshold', caption: 'The Threshold — Sample31', alt: 'Photograph by Irina Crawford: Sample31.jpg', layout: '' },
+    { file: 'Tulum_January2020_01.jpg', category: 'threshold', caption: 'The Threshold — Tulum January2020 01', alt: 'Photograph by Irina Crawford: Tulum_January2020_01.jpg', layout: '' },
+    { file: 'Tulum_January2020_19.jpg', category: 'threshold', caption: 'The Threshold — Tulum January2020 19', alt: 'Photograph by Irina Crawford: Tulum_January2020_19.jpg', layout: '' },
+    { file: 'Tulum_January2020_58.jpg', category: 'threshold', caption: 'The Threshold — Tulum January2020 58', alt: 'Photograph by Irina Crawford: Tulum_January2020_58.jpg', layout: '' },
+    { file: 'Tulum_January2020_59.jpg', category: 'threshold', caption: 'The Threshold — Tulum January2020 59', alt: 'Photograph by Irina Crawford: Tulum_January2020_59.jpg', layout: '' },
+    { file: 'Tulum_January2020_61.jpg', category: 'threshold', caption: 'The Threshold — Tulum January2020 61', alt: 'Photograph by Irina Crawford: Tulum_January2020_61.jpg', layout: '' },
+    { file: 'Tulum_January2020_67.jpg', category: 'threshold', caption: 'The Threshold — Tulum January2020 67', alt: 'Photograph by Irina Crawford: Tulum_January2020_67.jpg', layout: '' },
+    { file: 'Will09_BW.jpg', category: 'gaze', caption: 'The Gaze — Will09 Bw', alt: 'Photograph by Irina Crawford: Will09_BW.jpg', layout: '' },
+    { file: 'Will10.jpg', category: 'gaze', caption: 'The Gaze — Will10', alt: 'Photograph by Irina Crawford: Will10.jpg', layout: '' },
+    { file: 'Will14.jpg', category: 'gaze', caption: 'The Gaze — Will14', alt: 'Photograph by Irina Crawford: Will14.jpg', layout: '' },
+    { file: '_G3A0229.jpg', category: 'threshold', caption: 'The Threshold —  G3A0229', alt: 'Photograph by Irina Crawford: _G3A0229.jpg', layout: '' },
+    { file: '_G3A0668.jpg', category: 'threshold', caption: 'The Threshold —  G3A0668', alt: 'Photograph by Irina Crawford: _G3A0668.jpg', layout: '' },
+    { file: '_G3A0742.jpg', category: 'threshold', caption: 'The Threshold —  G3A0742', alt: 'Photograph by Irina Crawford: _G3A0742.jpg', layout: '' },
+    { file: '_G3A1169.jpg', category: 'threshold', caption: 'The Threshold —  G3A1169', alt: 'Photograph by Irina Crawford: _G3A1169.jpg', layout: '' },
+    { file: '_G3A2032-Recovered.jpg', category: 'threshold', caption: 'The Threshold —  G3A2032 Recovered', alt: 'Photograph by Irina Crawford: _G3A2032-Recovered.jpg', layout: '' },
+    { file: '_G3A3600.jpg', category: 'threshold', caption: 'The Threshold —  G3A3600', alt: 'Photograph by Irina Crawford: _G3A3600.jpg', layout: '' },
+    { file: '_G3A3610.jpg', category: 'threshold', caption: 'The Threshold —  G3A3610', alt: 'Photograph by Irina Crawford: _G3A3610.jpg', layout: '' },
+    { file: '_G3A3693.jpg', category: 'threshold', caption: 'The Threshold —  G3A3693', alt: 'Photograph by Irina Crawford: _G3A3693.jpg', layout: '' },
+    { file: '_G3A3714.jpg', category: 'threshold', caption: 'The Threshold —  G3A3714', alt: 'Photograph by Irina Crawford: _G3A3714.jpg', layout: '' },
+    { file: '_G3A4518.jpg', category: 'threshold', caption: 'The Threshold —  G3A4518', alt: 'Photograph by Irina Crawford: _G3A4518.jpg', layout: '' },
+    { file: '_G3A5407B.jpg', category: 'threshold', caption: 'The Threshold —  G3A5407B', alt: 'Photograph by Irina Crawford: _G3A5407B.jpg', layout: '' },
+    { file: '_G3A6641 copy.jpg', category: 'threshold', caption: 'The Threshold —  G3A6641', alt: 'Photograph by Irina Crawford: _G3A6641 copy.jpg', layout: '' },
+    { file: '_G3A6721 copy.jpg', category: 'threshold', caption: 'The Threshold —  G3A6721', alt: 'Photograph by Irina Crawford: _G3A6721 copy.jpg', layout: '' },
+    { file: '_G3A6840.jpg', category: 'threshold', caption: 'The Threshold —  G3A6840', alt: 'Photograph by Irina Crawford: _G3A6840.jpg', layout: '' },
+    { file: '_G3A7470.jpg', category: 'threshold', caption: 'The Threshold —  G3A7470', alt: 'Photograph by Irina Crawford: _G3A7470.jpg', layout: '' },
+    { file: '_G3A7538 copy.jpg', category: 'threshold', caption: 'The Threshold —  G3A7538', alt: 'Photograph by Irina Crawford: _G3A7538 copy.jpg', layout: '' },
+    { file: '_G3A7589.jpg', category: 'threshold', caption: 'The Threshold —  G3A7589', alt: 'Photograph by Irina Crawford: _G3A7589.jpg', layout: '' },
+    { file: '_G3A7868.jpg', category: 'threshold', caption: 'The Threshold —  G3A7868', alt: 'Photograph by Irina Crawford: _G3A7868.jpg', layout: '' },
+    { file: '_G3A8074.jpg', category: 'threshold', caption: 'The Threshold —  G3A8074', alt: 'Photograph by Irina Crawford: _G3A8074.jpg', layout: '' },
+    { file: '_G3A8113b.jpg', category: 'threshold', caption: 'The Threshold —  G3A8113B', alt: 'Photograph by Irina Crawford: _G3A8113b.jpg', layout: '' },
+    { file: '_G3A8536.jpg', category: 'threshold', caption: 'The Threshold —  G3A8536', alt: 'Photograph by Irina Crawford: _G3A8536.jpg', layout: '' },
+    { file: '_MG_1382-1S.jpg', category: 'threshold', caption: 'The Threshold —  Mg 1382 1S', alt: 'Photograph by Irina Crawford: _MG_1382-1S.jpg', layout: '' },
+    { file: '_MG_1589B.jpg', category: 'threshold', caption: 'The Threshold —  Mg 1589B', alt: 'Photograph by Irina Crawford: _MG_1589B.jpg', layout: '' },
+    { file: '_MG_4789.jpg', category: 'threshold', caption: 'The Threshold —  Mg 4789', alt: 'Photograph by Irina Crawford: _MG_4789.jpg', layout: '' },
+    { file: '_MG_8849.jpg', category: 'threshold', caption: 'The Threshold —  Mg 8849', alt: 'Photograph by Irina Crawford: _MG_8849.jpg', layout: '' },
+    { file: '_MG_8857.jpg', category: 'threshold', caption: 'The Threshold —  Mg 8857', alt: 'Photograph by Irina Crawford: _MG_8857.jpg', layout: '' },
+    { file: '_MG_9233S.jpg', category: 'threshold', caption: 'The Threshold —  Mg 9233S', alt: 'Photograph by Irina Crawford: _MG_9233S.jpg', layout: '' },
+    { file: 'berit03.jpg', category: 'gaze', caption: 'The Gaze — Berit03', alt: 'Photograph by Irina Crawford: berit03.jpg', layout: '' },
+    { file: 'berit12.jpg', category: 'gaze', caption: 'The Gaze — Berit12', alt: 'Photograph by Irina Crawford: berit12.jpg', layout: '' },
+    { file: 'berit21.jpg', category: 'gaze', caption: 'The Gaze — Berit21', alt: 'Photograph by Irina Crawford: berit21.jpg', layout: '' },
+    { file: 'carter03.jpg', category: 'gaze', caption: 'The Gaze — Carter03', alt: 'Photograph by Irina Crawford: carter03.jpg', layout: '' },
+    { file: 'carter09.jpg', category: 'gaze', caption: 'The Gaze — Carter09', alt: 'Photograph by Irina Crawford: carter09.jpg', layout: '' },
+    { file: 'carter_film1.jpg', category: 'threshold', caption: 'The Threshold — Carter Film1', alt: 'Photograph by Irina Crawford: carter_film1.jpg', layout: '' },
+    { file: 'carter_film3.jpg', category: 'threshold', caption: 'The Threshold — Carter Film3', alt: 'Photograph by Irina Crawford: carter_film3.jpg', layout: '' },
+    { file: 'carter_film7.jpg', category: 'threshold', caption: 'The Threshold — Carter Film7', alt: 'Photograph by Irina Crawford: carter_film7.jpg', layout: '' },
+    { file: 'dreamnorway.jpg', category: 'threshold', caption: 'The Threshold — Dreamnorway', alt: 'Photograph by Irina Crawford: dreamnorway.jpg', layout: '' },
+    { file: 'giannina02.jpg', category: 'gaze', caption: 'The Gaze — Giannina02', alt: 'Photograph by Irina Crawford: giannina02.jpg', layout: '' },
+    { file: 'giannina15.jpg', category: 'gaze', caption: 'The Gaze — Giannina15', alt: 'Photograph by Irina Crawford: giannina15.jpg', layout: '' },
+    { file: 'hannah19.jpg', category: 'gaze', caption: 'The Gaze — Hannah19', alt: 'Photograph by Irina Crawford: hannah19.jpg', layout: '' },
+    { file: 'maxine_06B.jpg', category: 'gaze', caption: 'The Gaze — Maxine 06B', alt: 'Photograph by Irina Crawford: maxine_06B.jpg', layout: '' },
+    { file: 'maxine_08.jpg', category: 'gaze', caption: 'The Gaze — Maxine 08', alt: 'Photograph by Irina Crawford: maxine_08.jpg', layout: '' },
+    { file: 'maxine_23.jpg', category: 'gaze', caption: 'The Gaze — Maxine 23', alt: 'Photograph by Irina Crawford: maxine_23.jpg', layout: '' },
+    { file: 'nhmla03.jpg', category: 'threshold', caption: 'The Threshold — Nhmla03', alt: 'Photograph by Irina Crawford: nhmla03.jpg', layout: '' },
+    { file: 'sanpedro01.jpg', category: 'threshold', caption: 'The Threshold — Sanpedro01', alt: 'Photograph by Irina Crawford: sanpedro01.jpg', layout: '' },
+    { file: 'the big picture3.jpg', category: 'threshold', caption: 'The Threshold — The Big Picture3', alt: 'Photograph by Irina Crawford: the big picture3.jpg', layout: '' },
+    { file: 'the big picture5.jpg', category: 'threshold', caption: 'The Threshold — The Big Picture5', alt: 'Photograph by Irina Crawford: the big picture5.jpg', layout: '' },
+    { file: 'the big picture6.jpg', category: 'threshold', caption: 'The Threshold — The Big Picture6', alt: 'Photograph by Irina Crawford: the big picture6.jpg', layout: '' },
 ];
 
 function renderArchiveGallery() {
@@ -104,7 +164,7 @@ function renderArchiveGallery() {
 function applyGalleryFilter(filter) {
     const copy = document.getElementById('portfolioChapterCopy');
     const gallery = document.getElementById('gallery');
-    const chapter = galleryChapters[filter] || galleryChapters.witness;
+    const chapter = galleryChapters[filter] || galleryChapters.gaze;
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     document.querySelectorAll('[data-gallery-filter]').forEach((button) => {
@@ -144,7 +204,7 @@ function applyGalleryFilter(filter) {
 }
 
 renderArchiveGallery();
-applyGalleryFilter('witness');
+applyGalleryFilter('gaze');
 
 document.addEventListener('DOMContentLoaded', () => {
 
@@ -290,6 +350,6 @@ document.addEventListener('DOMContentLoaded', () => {
         button.addEventListener('click', () => applyGalleryFilter(button.dataset.galleryFilter));
     });
 
-    applyGalleryFilter('witness');
+    applyGalleryFilter('gaze');
 
 });
