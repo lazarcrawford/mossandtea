@@ -203,8 +203,7 @@ function applyGalleryFilter(filter) {
     if (copy) copy.textContent = chapter.text;
 }
 
-renderArchiveGallery();
-applyGalleryFilter('gaze');
+// renderArchiveGallery and initial filter moved inside DOMContentLoaded
 
 document.addEventListener('DOMContentLoaded', () => {
 
