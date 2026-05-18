@@ -98,6 +98,37 @@ for js in ["js/main.js", "admin/js/admin.js", "hermitage/js/hermitage.js", "tele
         check(f"{js} syntax", result.returncode == 0)
 print()
 
+# === 3a. Telegram Console ===
+print("📱 Telegram Console")
+if file_exists("telegram-console/index.html") and file_exists("telegram-console/app.js"):
+    with open(os.path.join(SITE_DIR, "telegram-console/index.html")) as f:
+        console_html = f.read()
+    with open(os.path.join(SITE_DIR, "telegram-console/app.js")) as f:
+        console_js = f.read()
+
+    current_options = [
+        "hermitage",
+        "lantern-house",
+        "studio-site",
+        "studio-admin",
+        "operations",
+        "telegram-console",
+    ]
+    for option in current_options:
+        check(f"workspace option {option}", f'value="{option}"' in console_html)
+        check(f"workspace quick choice {option}", f'data-workspace-choice="{option}"' in console_html)
+    stale_options = ["Node 1", "LucidBridge", "CSG Workspace", "Crawford Mission Control"]
+    check("stale workspace options removed", not any(option in console_html or option in console_js for option in stale_options))
+    check("three-lens readout toggle present", 'id="three-lens-readout"' in console_html)
+    check("three-lens prompt instruction present", "Reframe the user's message through all three interpretation lenses" in console_js)
+    check("coherent meaning-in-action lens present", "Coherent interpretation - meaning in action" in console_js)
+    check("lucid meaning-in-action lens present", "Lucid interpretation - meaning in action" in console_js)
+    check("kinetic meaning-in-action lens present", "Kinetic interpretation - meaning in action" in console_js)
+    check("three-lens payload metadata present", "readout_lenses" in console_js)
+    check("Eisenhower signal gate present", "Eisenhower read is urgent + important" in console_js)
+    check("repeat interrupts discouraged", "repeats prior information" in console_js)
+print()
+
 # === 4. Config ===
 print("🔌 Configuration")
 js_path = os.path.join(SITE_DIR, "admin/js/admin.js")

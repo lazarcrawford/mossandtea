@@ -323,8 +323,31 @@ button:focus-visible {
 
 .rig-controls {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 1.1fr 0.9fr minmax(150px, 0.58fr);
   gap: 12px;
+}
+
+.readout-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  align-self: end;
+  min-height: 50px;
+  padding: 0 12px;
+  border: 1px solid rgba(255, 233, 204, 0.22);
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.36);
+}
+
+.readout-toggle input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--accent-2);
+}
+
+.readout-toggle span {
+  align-self: center;
 }
 
 .rig-footer {

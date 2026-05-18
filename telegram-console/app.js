@@ -7,6 +7,7 @@
   const winInput = document.querySelector(".win-mirror");
   const workspaceInput = document.getElementById("workspace");
   const modeInput = document.getElementById("mode");
+  const readoutInput = document.getElementById("three-lens-readout");
   const status = document.getElementById("status");
   const terminalWorkspace = document.getElementById("terminal-workspace");
   const terminalMode = document.getElementById("terminal-mode");
@@ -25,12 +26,12 @@
   const clock = document.getElementById("clock");
   const particles = [];
   const workspaceLabels = {
-    "Web Engineering": "Web Engineering - Moss & Tea",
-    "Node 1": "CSG - Node 1",
-    "LucidBridge": "CSG - LucidBridge",
-    "Mission Control": "Crawford Mission Control",
-    "Bridge Ops": "Telegram Bridge Ops",
-    "CSG": "CSG Workspace",
+    hermitage: "Hermitage - Client Portal",
+    "lantern-house": "Lantern House - Design System",
+    "studio-site": "Moss & Tea - Studio Site",
+    "studio-admin": "Studio Admin",
+    operations: "Operations & Deploy",
+    "telegram-console": "Telegram Console",
   };
   let theme = localStorage.getItem("codex-console-theme") || "harness";
   let pointer = { x: window.innerWidth / 2, y: window.innerHeight / 2, active: false };
@@ -110,6 +111,11 @@
     if (launchMode === "menu preview") {
       writeFeed("menu preview: open via /console keyboard to transmit");
     }
+  }
+
+  function buildPromptText(text) {
+    if (!readoutInput.checked) return text;
+    return `${text}\n\nSignal discipline:\n- Do not call this a Prometheus interrupt unless the Eisenhower read is urgent + important.\n- If the update is important but not urgent, call it Prometheus signal or Prometheus dyad update.\n- If it repeats prior information or is only a heartbeat/progress note, say that it should not be sent as an interrupt.\n- Include the Eisenhower classification and the concrete reason the message is worth sending.\n\nDelivery format:\n- Always send a beautifully formatted text signal, even if voice is also useful.\n- Voice may be a companion layer, but the text is the primary artifact.\n- Use short bounded headers so Lazar can interpret the signal at a glance in a social or quiet setting.\n- Group meaning semantically instead of sending a raw data dump.\n- End with one concrete next move or a clear reason no move is needed.\n\nReframe the user's message through all three interpretation lenses, each expressed as meaning in action:\n- Coherent interpretation - meaning in action: translate the message into purpose, structure, state, and commitments.\n- Lucid interpretation - meaning in action: translate the message into active signals, terrain, reservoirs, and review gates.\n- Kinetic interpretation - meaning in action: translate the message into what is moving now and the next concrete move.`;
   }
 
   function resizeCanvas() {
@@ -201,12 +207,15 @@
       return;
     }
     writeFeed("transmitting signal to Telegram...");
+    const promptText = buildPromptText(text);
     const payload = {
       type: "codex_prompt",
-      text,
+      text: promptText,
+      original_text: text,
       workspace: workspaceInput.value,
       mode: modeInput.value,
       theme,
+      readout_lenses: readoutInput.checked ? ["coherent", "lucid", "kinetic"] : [],
       sent_at: new Date().toISOString(),
     };
     if (telegram && telegram.sendData && isKeyboardLaunch()) {
@@ -222,7 +231,7 @@
         telegram.showAlert("This menu launch is preview-only for sending. In the chat, send /console and open the keyboard button so Telegram can hand the prompt to the bot.");
       }
     } else {
-      navigator.clipboard?.writeText(text).catch(() => {});
+      navigator.clipboard?.writeText(promptText).catch(() => {});
       setStatus("Preview mode: copied prompt. Open inside Telegram to transmit.");
     }
   }

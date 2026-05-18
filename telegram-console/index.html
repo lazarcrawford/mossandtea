@@ -37,7 +37,7 @@
             </div>
             <div class="visor">
               <div class="hud-strip">
-                <span id="hud-workspace">Web Engineering</span>
+                <span id="hud-workspace">Hermitage - Client Portal</span>
                 <span id="hud-mode">fresh</span>
                 <span id="hud-launch">checking launch</span>
               </div>
@@ -50,12 +50,12 @@
             <label>
               Workspace
               <select id="workspace" name="workspace">
-                <option value="Web Engineering">Web Engineering - Moss & Tea</option>
-                <option value="Node 1">CSG - Node 1</option>
-                <option value="LucidBridge">CSG - LucidBridge</option>
-                <option value="Mission Control">Crawford Mission Control</option>
-                <option value="Bridge Ops">Telegram Bridge Ops</option>
-                <option value="CSG">CSG Workspace</option>
+                <option value="hermitage">Hermitage - Client Portal</option>
+                <option value="lantern-house">Lantern House - Design System</option>
+                <option value="studio-site">Moss &amp; Tea - Studio Site</option>
+                <option value="studio-admin">Studio Admin</option>
+                <option value="operations">Operations &amp; Deploy</option>
+                <option value="telegram-console">Telegram Console</option>
               </select>
             </label>
             <label>
@@ -64,6 +64,10 @@
                 <option value="fresh">Fresh turn</option>
                 <option value="resume">Resume latest Codex session</option>
               </select>
+            </label>
+            <label class="readout-toggle">
+              <input id="three-lens-readout" name="three-lens-readout" type="checkbox" checked>
+              <span>Three-lens read</span>
             </label>
           </div>
 
@@ -87,7 +91,7 @@
               <span>$ codex signal --workspace</span>
             </label>
             <div class="terminal-controls" aria-hidden="true">
-              <span id="terminal-workspace">Web Engineering - Moss & Tea</span>
+              <span id="terminal-workspace">Hermitage - Client Portal</span>
               <span id="terminal-mode">fresh</span>
             </div>
             <div class="terminal-editor" data-before="$ ">
@@ -117,7 +121,7 @@
             </div>
             <div class="win-content">
               <p>C:\CODEX&gt; connected to Telegram Bridge v3</p>
-              <p id="win-line">C:\CODEX&gt; workspace: Web Engineering - Moss & Tea | mode: fresh</p>
+              <p id="win-line">C:\CODEX&gt; workspace: Hermitage - Client Portal | mode: fresh</p>
               <div class="win-feed" id="win-feed">idle</div>
               <textarea class="win-mirror" rows="8" autocomplete="off" spellcheck="true" placeholder="Ask Codex something..."></textarea>
               <button class="win-submit" type="submit">Send to Codex</button>
@@ -132,12 +136,12 @@
             <button type="button" data-mode-choice="fresh">Mode: Fresh turn</button>
             <button type="button" data-mode-choice="resume">Mode: Resume latest</button>
             <hr>
-            <button type="button" data-workspace-choice="Web Engineering">Web Engineering</button>
-            <button type="button" data-workspace-choice="Node 1">Node 1</button>
-            <button type="button" data-workspace-choice="LucidBridge">LucidBridge</button>
-            <button type="button" data-workspace-choice="Mission Control">Mission Control</button>
-            <button type="button" data-workspace-choice="Bridge Ops">Bridge Ops</button>
-            <button type="button" data-workspace-choice="CSG">CSG</button>
+            <button type="button" data-workspace-choice="hermitage">Hermitage</button>
+            <button type="button" data-workspace-choice="lantern-house">Lantern House</button>
+            <button type="button" data-workspace-choice="studio-site">Studio Site</button>
+            <button type="button" data-workspace-choice="studio-admin">Studio Admin</button>
+            <button type="button" data-workspace-choice="operations">Operations</button>
+            <button type="button" data-workspace-choice="telegram-console">Telegram Console</button>
           </div>
 
           <div class="taskbar">
